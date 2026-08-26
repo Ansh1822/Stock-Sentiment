@@ -1,0 +1,6 @@
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+nltk>=3.8          # optional: swap in VADER for richer sentiment
+praw>=7.7          # optional: only needed for the Reddit stretch goal
